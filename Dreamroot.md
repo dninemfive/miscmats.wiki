@@ -1,4 +1,3 @@
-# Dreamroot
 Dreamroot is a woody, flowering plant whose roots produce a hallucinogenic sap which can be refined into chemical precursors.
 
 ## Dreamroot Plant
