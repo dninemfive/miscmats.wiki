@@ -7,3 +7,7 @@ Obsidian is a legendary resource often attributed to dragonfire, but more scient
 [image]
 
 A common feature of legend, Mythril is a light material with properties perfectly-suited to producing weapons and armor. Such items made from Mythril tend to be higher quality than ones made from similar materials. >!test!<
+
+>! test
+
+>! test !< other test
