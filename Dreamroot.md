@@ -6,7 +6,7 @@ Dreamroot is a woody, flowering plant whose roots produce a hallucinogenic sap w
 Dreamroot plants can be planted with the Dreamroot technology, which is granted automatically to tribal starts. Harvesting dreamroot plants produces dreamroot and a small amount of wood.
 
 ## Dreamroot
-[image]
+[[https://github.com/dninemfive/miscmats/blob/master/Textures/Items/Dreamroot.png|alt=Dreamroot]]
 
 Dreamroot is harvested from the plant, and can be manufactured into dreamroot tea or, with the Neutroamine Production research, into Neutroamine, which is required to produce industrial medicine.
 
