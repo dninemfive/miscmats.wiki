@@ -1,7 +1,7 @@
 Dreamroot is a woody, flowering plant whose roots produce a hallucinogenic sap which can be refined into chemical precursors.
 
 ## Dreamroot Plant
-[image]
+[[https://github.com/dninemfive/miscmats/blob/master/Textures/Plants/Dreamroot/DreamrootA.png|alt=Dreamroot Plant]]
 
 Dreamroot plants can be planted with the Dreamroot technology, which is granted automatically to tribal starts. Harvesting dreamroot plants produces dreamroot and a small amount of wood.
 
